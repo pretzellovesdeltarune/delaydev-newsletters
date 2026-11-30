@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Winter</title>
+
+<style>
+@font-face {
+  font-family: 'mainfont';
+  src: url('assets/8bitOperatorPlus-Regular.ttf') format('truetype');
+}
+
+body {
+  background-color: black;
+  text-align: center;
+  margin-top: 100px;
+}
+
+#ball {
+  width: 200px;
+  cursor: pointer;
+}
+
+.shake {
+  animation: shaking 0.5s;
+}
+
+@keyframes shaking {
+  0% { transform: translateX(0px); }
+  20% { transform: translateX(-20px); }
+  40% { transform: translateX(20px); }
+  60% { transform: translateX(-20px); }
+  80% { transform: translateX(20px); }
+  100% { transform: translateX(0px); }
+}
+
+#text {
+  font-family: 'mainfont', monospace;
+  font-size: 30px;
+  color: white;
+  margin-top: 20px;
+  display: none;
+}
+</style>
+</head>
+
+<body>
+
+<img id="ball" src="gacha ball.png" onclick="shakeBall()">
+
+<p id="text">Come back on December 2nd.</p>
+
+<script>
+function shakeBall() {
+  var ball = document.getElementById("ball");
+  var text = document.getElementById("text");
+
+  ball.classList.remove("shake");
+  void ball.offsetWidth;
+  ball.classList.add("shake");
+
+  text.style.display = "block";
+}
+</script>
+
+</body>
+</html>
