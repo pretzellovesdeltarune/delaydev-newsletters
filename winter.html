@@ -1,3 +1,4 @@
+<!-- i'm so stupid 😭 -->
 <!DOCTYPE html>
 <html>
 <head>
@@ -12,12 +13,18 @@
 body {
   background-color: black;
   text-align: center;
-  margin-top: 100px;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
 #ball {
-  width: 200px;
+  width: 120px;
   cursor: pointer;
+  image-rendering: pixelated;
 }
 
 .shake {
@@ -26,39 +33,35 @@ body {
 
 @keyframes shaking {
   0% { transform: translateX(0px); }
-  20% { transform: translateX(-20px); }
-  40% { transform: translateX(20px); }
-  60% { transform: translateX(-20px); }
-  80% { transform: translateX(20px); }
+  20% { transform: translateX(-10px); }
+  40% { transform: translateX(10px); }
+  60% { transform: translateX(-10px); }
+  80% { transform: translateX(10px); }
   100% { transform: translateX(0px); }
 }
 
 #text {
   font-family: 'mainfont', monospace;
-  font-size: 30px;
+  font-size: 24px;
   color: white;
-  margin-top: 20px;
-  display: none;
+  margin-top: 40px;
 }
 </style>
 </head>
 
 <body>
 
-<img id="ball" src="gacha ball.png" onclick="shakeBall()">
+<img id="ball" src="gachaball_full.png" onclick="shakeBall()">
 
 <p id="text">Come back on December 2nd.</p>
 
 <script>
 function shakeBall() {
   var ball = document.getElementById("ball");
-  var text = document.getElementById("text");
 
   ball.classList.remove("shake");
   void ball.offsetWidth;
   ball.classList.add("shake");
-
-  text.style.display = "block";
 }
 </script>
 
