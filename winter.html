@@ -1,70 +1,126 @@
-<!-- i'm so stupid 😭 -->
 <!DOCTYPE html>
 <html>
 <head>
-<title>Winter</title>
+    <title>Daily Teaser #1</title>
+    <style>
+        @font-face {
+            font-family: 'mainfont';
+            src: url('assets/8bitOperatorPlus-Regular.ttf');
+        }
 
-<style>
-@font-face {
-  font-family: 'mainfont';
-  src: url('assets/8bitOperatorPlus-Regular.ttf') format('truetype');
-}
+        @font-face {
+            font-family: 'biggerfont';
+            src: url('assets/8bitoperator_jve.ttf?v=2');
+        }
 
-body {
-  background-color: black;
-  text-align: center;
-  margin: 0;
-  height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-}
+        body {
+            background-color: black;
+            color: #ff9900;
+            font-family: 'mainfont', sans-serif;
+            margin: 0;
+            padding: 20px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+    
+        .container {
+            max-width: 600px;
+            width: 100%;
+            text-align: left;
+            padding-left: 2px;
+            box-sizing: border-box;
+            position: relative;
+        }
+    
+        .logo {
+            width: 596px;
+            height: 200px;
+            display: block;
+            margin: 0 auto 20px auto;
+        }
+    
+        .slide {
+            width: 800px;
+            height: 272px;
+            display: block;
+            position: relative;
+            left: 50%;
+            transform: translateX(-50%);
+            margin: 20px 0;
 
-#ball {
-  width: 120px;
-  cursor: pointer;
-  image-rendering: pixelated;
-}
+            image-rendering: pixelated;
+            image-rendering: crisp-edges;
+            image-rendering: -moz-crisp-edges;
+        }
 
-.shake {
-  animation: shaking 0.5s;
-}
+        .image {
+            display: block;
+            width: auto;
+            height: auto;
+            margin: 20px auto;
+            max-width: 100%;
 
-@keyframes shaking {
-  0% { transform: translateX(0px); }
-  20% { transform: translateX(-10px); }
-  40% { transform: translateX(10px); }
-  60% { transform: translateX(-10px); }
-  80% { transform: translateX(10px); }
-  100% { transform: translateX(0px); }
-}
+            image-rendering: pixelated;
+            image-rendering: crisp-edges;
+            image-rendering: -moz-crisp-edges;
+        }
 
-#text {
-  font-family: 'mainfont', monospace;
-  font-size: 24px;
-  color: white;
-  margin-top: 40px;
-}
-</style>
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            margin-bottom: 20px;
+            font-size: 14px;
+            color: #888888;
+        }
+        
+        .footer-links {
+            margin-top: 8px;
+            font-size: 14px;
+        }
+        
+        .footer-links a {
+            color: #888888;
+            text-decoration: underline;
+        }
+        
+        .footer-links a:hover {
+            color: #ffffff;
+        }
+    </style>
 </head>
-
 <body>
-
-<!-- ... no, i got nothing for this one, i'm just stupid. -->
-<img id="ball" src="assets/gachaball.png" onclick="shakeBall()">
-
-<p id="text">Not yet.</p>
-
-<script>
-function shakeBall() {
-  var ball = document.getElementById("ball");
-
-  ball.classList.remove("shake");
-  void ball.offsetWidth;
-  ball.classList.add("shake");
-}
-</script>
+    <div class="container">
+        <img src="assets/daily teaser 1 logo.png?v=3" alt="Newsletter Logo" class="logo">
+        <img src="assets/pretzelseptember_slide1.png?v=2" alt="Pretzel Slide 0" class="slide">
+        <p>By the uh, title up there, you might already know what this is.</p>
+        <p>So for this page, every day until December 25th... (or until Delayed Development releases) You guys get a daily teaser!</p>
+        <p>&nbsp;</p>
+        <p>Sound cool, right?</p>
+        <p>Well here it is!</p>
+        <p>&nbsp;</p>
+        <img src="assets/daily teaser 1 image.png" alt="IMAGE RAAH" class="image">
+        <p>&nbsp;</p>
+        <p>And yes, this is Weird Route related.</p>
+        <p>On an unrelated note... Delayed Development will now be using G3M Studio, if you... know what that is, or care.</p>
+        <div class="footer">
+            <p style="margin: 0;">pretzel_xdxd</p>
+            <div class="footer-links">
+                <a href="https://discord.gg/AXCnQatFcn" target="_blank" rel="noopener noreferrer">Discord</a> | 
+                <a href="https://www.youtube.com/@pretzeldeltarune" target="_blank" rel="noopener noreferrer">YouTube</a>
+            </div>
+        </div>
+    </div>
 
 </body>
 </html>
